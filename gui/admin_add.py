@@ -1,0 +1,1 @@
+from gui.admin_panel import admin_panel_screen as admin_add_screen
